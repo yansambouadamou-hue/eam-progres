@@ -1,7 +1,7 @@
 backend:
   name: github
   branch: main
-
+  repo: yansambouadamou-hue/eam-progres
 # Pour tester en local (optionnel)
 local_backend: true
 
