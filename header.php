@@ -10,6 +10,7 @@
 
 <header>
     <div class="nav-container">
+        <a href="actualites.php">Actualités</a>
         <a href="<?php echo esc_url(home_url('/')); ?>" class="logo">
             <span class="logo-mark">
                 <svg viewBox="0 0 24 24"><path d="M12 3v18M8 8c2 3 4 3 8 0M8 14c2 3 4 3 8 0" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
